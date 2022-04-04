@@ -9,9 +9,13 @@ MVP:
 Work Breakdown
 Monday:
 Elhoussine: Schema for backend, models
+
 Alex: Display jobs and contacts, create jobs, skeleton components
+
 Ras: skeleton components
+
 Kevin: Create seeds, styling
+
 
 
 
