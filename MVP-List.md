@@ -1,3 +1,4 @@
+MVPs:
 
 0: User Authentication
 1. Job Application list
@@ -6,5 +7,6 @@
 4. Contacts / Network list
 
 Bonus MVPS:
+
 5. Interviews list
 6. Youtube Videos 
