@@ -5,5 +5,4 @@
 4. Contacts / Network list
 
 Bonus:
-
 5. Show Youtube Videos on algos page
