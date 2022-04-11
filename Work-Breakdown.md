@@ -1,4 +1,4 @@
-## Monday:
+### Monday 4/4/2021:
 
 Elhoussine: Schema for backend, models
 
@@ -8,24 +8,14 @@ Ras: skeleton components
 
 Kevin: Create seeds, styling
 
-Tuesday: CSS styling for pages, backend support
 
-Wednesday: CSS styling
+Kevin: CSS styling for pages, backend support
+Elhoussine: Routes for jobs, contacts, algorithms
+Alex: Have tables input data and write onto database (and update)
+Ras: Frontend logic for 2 featured problems a day
 
-Elhoussine:
-
-Tuesday: Routes for jobs, contacts, algorithms
-
-Wednesday: CSS / Frontend support
-
-Alex:
-
-Tuesday: Have tables input data and write onto database (and update)
-
-Wednesday: Job CRUD (forms, buttons)
-
-Ras:
-
-Tuesday: 2 a day logic
-
-Wednesday: Progress Bar, CRUD for algos
+## Wednesday
+Kevin: CSS styling and production README
+Elhoussine: CSS / Frontend support
+Alex: Job CRUD (forms, buttons)
+Ras: Progress Bar, CRUD for algos
