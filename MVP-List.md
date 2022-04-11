@@ -1,4 +1,4 @@
-## 0: <>User Authentication</>
+## 0: User Authentication
 1. Job Application list
 2. Algorithms page / Daily Practice
 3. Search
